@@ -1,0 +1,64 @@
+[PERGUNTA]
+Minha internet esta lenta
+[RESPOSTA]
+Verifique se há muitos dispositivos conectados e tente reiniciar o roteador. Caso o problema persista, realize um teste de velocidade e envie o resultado para nosso suporte técnico.
+
+[PERGUNTA]
+nao consigo conectar na internet
+[RESPOSTA]
+Verifique se o cabo do modem está corretamente conectado e se as luzes de conexão estão acesas. Em seguida, reinicie o modem e o roteador.
+
+[PERGUNTA]
+a internet caiu
+[RESPOSTA]
+Verifique se há manutenção programada em sua região. Você pode consultar no aplicativo da provedora ou no site oficial. Se não houver, reinicie seus equipamentos.
+
+[PERGUNTA]
+Qual a Velocidade do Plano.
+[RESPOSTA]
+A velocidade do seu plano pode ser consultada no aplicativo da provedora ou na fatura mensal. Caso queira alterar o plano, posso te ajudar com as opções disponíveis.
+
+[PERGUNTA]
+como reiniciar o roteador?
+[RESPOSTA]
+Desligue o roteador da tomada, aguarde 10 segundos e ligue novamente. Espere até que todas as luzes fiquem acesas novamente.
+
+[PERGUNTA]
+como alterar a senha do wi-fi?
+[RESPOSTA]
+Acesse o painel de configuração do roteador digitando o endereço 192.168.0.1 no navegador. Faça login com o usuário e senha padrão do seu roteador, e então altere o nome e a senha da rede Wi-Fi.
+
+[PERGUNTA]
+estou com sinal fraco
+[RESPOSTA]
+Verifique se o roteador está em um local central e elevado, longe de paredes grossas e eletrônicos. Se possível, reposicione o roteador para melhorar o alcance.
+
+[PERGUNTA]
+posso usar repetidor de sinal?
+[RESPOSTA]
+Sim! O repetidor ajuda a ampliar o alcance da rede Wi-Fi. Escolha um modelo compatível com seu roteador e siga o manual para configurá-lo.
+
+[PERGUNTA]
+como falar com um atendente
+[RESPOSTA]
+Para falar com um atendente humano, entre em contato pelo número 0800-123-4567 ou envie uma mensagem pelo WhatsApp oficial da provedora.
+
+[PERGUNTA]
+Horarios de atendimento
+[RESPOSTA]
+Nosso suporte técnico funciona 24 horas por dia, 7 dias por semana.
+
+[PERGUNTA]
+como cancelar meu plano
+[RESPOSTA]
+Você pode solicitar o cancelamento diretamente pelo aplicativo, site oficial ou ligando para o nosso suporte. Antes de cancelar, podemos verificar se há ofertas melhores disponíveis.
+
+[PERGUNTA]
+como atualizar o firmware do roteador
+[RESPOSTA]
+Acesse o painel do roteador pelo endereço 192.168.0.1 e procure pela opção de atualização. Faça o download do firmware mais recente no site do fabricante e siga as instruções.
+
+[PERGUNTA]
+Meu roteador esta com uma luz vermelha
+[RESPOSTA]
+A luz vermelha geralmente indica falha de conexão com a internet. Verifique os cabos, reinicie o modem e o roteador. Se o problema continuar, entre em contato com o suporte técnico.
